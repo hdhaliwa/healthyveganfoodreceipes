@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Healthy Food Recipes</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Healthy Food Recipes home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 21c4.4-2.7 7.6-6.5 8.1-11.1.2-1.9-.9-3.7-2.7-4.4-1.9-.7-3.9.1-5 1.7C11.3 5.6 9.3 4.8 7.4 5.5 5.6 6.2 4.5 8 4.7 9.9 5.2 14.5 7.6 18.1 12 21Z" />
+              <path d="M10.4 9.1c-1.7 1-2.5 2.8-2.4 5.2 2.5.2 4.3-.6 5.2-2.4.7-1.2.7-2.7 0-4-1.1.1-2 .5-2.8 1.2Z" />
+            </svg>
+          </span>
+          Healthy Food Recipes
+        </a>
+        <div class="nav-links">
+          <a href="#recipes">Recipes</a>
+          <a href="#planner">Planner</a>
+          <a href="#guide">Guide</a>
+        </div>
+      </nav>
+
+      <section class="hero" aria-label="Fresh healthy recipes">
+        <div class="hero-content">
+          <p class="eyebrow">Fresh meals, real ingredients</p>
+          <h1>Healthy Food Recipes</h1>
+          <p class="hero-copy">
+            Colorful, balanced dishes for busy days, quiet mornings, and the
+            very specific hunger that arrives at 6:17 p.m.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#recipes">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16v4H4zM4 11h16v8H4z" />
+                <path d="M8 15h3M14 15h2" />
+              </svg>
+              Browse recipes
+            </a>
+            <a class="button ghost" href="#planner">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 2v4M16 2v4M3 9h18M5 5h14v16H5z" />
+              </svg>
+              Meal ideas
+            </a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Today's featured recipe">
+          <img
+            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+            alt="A bright salad bowl with greens, avocado, and vegetables"
+          />
+          <div>
+            <span>Today</span>
+            <strong>Garden Crunch Bowl</strong>
+            <small>18 min &middot; high fiber &middot; vegetarian</small>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section intro-strip" aria-label="Recipe benefits">
+        <div>
+          <strong>42</strong>
+          <span>weeknight-friendly ideas</span>
+        </div>
+        <div>
+          <strong>15m</strong>
+          <span>fastest full meal</span>
+        </div>
+        <div>
+          <strong>7</strong>
+          <span>balanced meal styles</span>
+        </div>
+      </section>
+
+      <section class="section recipe-section" id="recipes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Recipe library</p>
+            <h2>Pick what your day needs.</h2>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m16.5 16.5 4 4" />
+            </svg>
+            <input id="recipeSearch" type="search" placeholder="Search meals" />
+          </label>
+        </div>
+
+        <div class="filters" aria-label="Recipe filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="breakfast">Breakfast</button>
+          <button class="filter" type="button" data-filter="lunch">Lunch</button>
+          <button class="filter" type="button" data-filter="dinner">Dinner</button>
+          <button class="filter" type="button" data-filter="snack">Snack</button>
+        </div>
+
+        <div class="recipe-grid" id="recipeGrid">
+          <article class="recipe-card" data-category="breakfast" data-title="Citrus Yogurt Parfait">
+            <img
+              src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
+              alt="Greek yogurt parfait with fruit and granola"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Breakfast</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Citrus Yogurt Parfait" data-save="Citrus Yogurt Parfait">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Citrus Yogurt Parfait</h3>
+              <p>Greek yogurt, orange, pistachio, chia, and a crisp oat crumble.</p>
+              <div class="meta">
+                <span>10 min</span>
+                <span>Protein-rich</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="lunch" data-title="Avocado Garden Toast">
+            <img
+              src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80"
+              alt="Avocado toast with egg and herbs"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Lunch</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Avocado Garden Toast" data-save="Avocado Garden Toast">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Avocado Garden Toast</h3>
+              <p>Sourdough, smashed avocado, jammy egg, radish, herbs, and lime.</p>
+              <div class="meta">
+                <span>15 min</span>
+                <span>Good fats</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="dinner" data-title="Lemon Herb Salmon Plate">
+            <img
+              src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80"
+              alt="Salmon dinner with vegetables and lemon"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Dinner</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Lemon Herb Salmon Plate" data-save="Lemon Herb Salmon Plate">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Lemon Herb Salmon Plate</h3>
+              <p>Roasted salmon, quinoa, asparagus, herbs, lemon, and olive oil.</p>
+              <div class="meta">
+                <span>28 min</span>
+                <span>Omega-3</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="snack" data-title="Berry Almond Smoothie">
+            <img
+              src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=900&q=80"
+              alt="Pink berry smoothie in a glass"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Snack</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Berry Almond Smoothie" data-save="Berry Almond Smoothie">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Berry Almond Smoothie</h3>
+              <p>Strawberry, blueberry, almond butter, oat milk, and flaxseed.</p>
+              <div class="meta">
+                <span>7 min</span>
+                <span>Antioxidants</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="dinner" data-title="Miso Vegetable Noodles">
+            <img
+              src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80"
+              alt="Vegetable noodle bowl with broth"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Dinner</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Miso Vegetable Noodles" data-save="Miso Vegetable Noodles">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Miso Vegetable Noodles</h3>
+              <p>Soba, mushrooms, greens, miso broth, ginger, sesame, and scallions.</p>
+              <div class="meta">
+                <span>24 min</span>
+                <span>Plant-forward</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="lunch" data-title="Mediterranean Chickpea Bowl">
+            <img
+              src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=900&q=80"
+              alt="Mediterranean chickpea bowl with vegetables"
+            />
+            <div class="recipe-body">
+              <div class="card-topline">
+                <span>Lunch</span>
+                <button class="icon-button save-button" type="button" aria-label="Save Mediterranean Chickpea Bowl" data-save="Mediterranean Chickpea Bowl">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21 12 17 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+              </div>
+              <h3>Mediterranean Chickpea Bowl</h3>
+              <p>Chickpeas, cucumber, tomato, greens, feta, olives, and tahini lemon sauce.</p>
+              <div class="meta">
+                <span>18 min</span>
+                <span>High fiber</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section planner" id="planner">
+        <div class="planner-copy">
+          <p class="eyebrow">Simple weekly rhythm</p>
+          <h2>A balanced plate without overthinking dinner.</h2>
+          <p>
+            Mix one colorful produce anchor, one satisfying protein, one smart
+            grain or starch, and one bright finish. The little formula works
+            whether you cook in ten minutes or forty.
+          </p>
+        </div>
+        <div class="plate-builder" aria-label="Balanced plate guide">
+          <div>
+            <span class="dot produce"></span>
+            <strong>Produce</strong>
+            <small>greens, squash, berries, tomatoes</small>
+          </div>
+          <div>
+            <span class="dot protein"></span>
+            <strong>Protein</strong>
+            <small>eggs, lentils, fish, tofu, chicken</small>
+          </div>
+          <div>
+            <span class="dot grain"></span>
+            <strong>Base</strong>
+            <small>quinoa, oats, soba, potato, rice</small>
+          </div>
+          <div>
+            <span class="dot finish"></span>
+            <strong>Finish</strong>
+            <small>citrus, herbs, seeds, yogurt sauce</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section guide" id="guide">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Kitchen notes</p>
+            <h2>Small moves, better meals.</h2>
+          </div>
+        </div>
+        <div class="guide-grid">
+          <article>
+            <span>01</span>
+            <h3>Prep a bright sauce</h3>
+            <p>Lemon tahini, herb yogurt, or chili lime vinaigrette turns leftovers into lunch.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Batch one base</h3>
+            <p>Cook grains, lentils, or roasted vegetables once and remix them through the week.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Add texture last</h3>
+            <p>Seeds, toasted nuts, crisp greens, and pickled onions keep healthy food lively.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Healthy Food Recipes</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
